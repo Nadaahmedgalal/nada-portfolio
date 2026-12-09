@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nada Ahmed - Cybersecurity and Digital Forensics Portfolio">
+<title>Nada Ahmed | Digital Forensics Portfolio</title>
+<style>
+:root{--bg:#0a1020;--panel:#111c31;--panel2:#15243c;--text:#eaf1fb;--muted:#aab8cc;--accent:#54d6c7;--accent2:#8ba8ff;--line:#263750;--warn:#ffd27a}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;background:rgba(10,16,32,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.brand{font-weight:800;letter-spacing:.5px;color:var(--text)}.brand span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:15px;font-size:.88rem}
+nav a{color:var(--muted)}nav a:hover{color:var(--accent)}
+.container{max-width:1100px;margin:auto;padding:0 22px}
+.hero{padding:92px 0 75px;background:radial-gradient(circle at 85% 15%,#1a3850 0,transparent 34%),radial-gradient(circle at 15% 80%,#182b4c 0,transparent 32%)}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.08;margin:14px 0}
+h1 span{color:var(--accent)}.lead{font-size:1.15rem;color:var(--muted);max-width:720px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;background:var(--accent);color:#07151c;font-weight:700}
+.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+section{padding:64px 0;border-bottom:1px solid var(--line);scroll-margin-top:75px}
+h2{font-size:2rem;margin:0 0 8px}h3{margin:8px 0;color:#fff}
+.subtitle{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p,.card li{color:var(--muted)}
+.tag{display:inline-block;border:1px solid #315b68;color:var(--accent);padding:3px 9px;border-radius:99px;font-size:.78rem;margin:3px}
+ul{padding-left:20px}li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;background:var(--panel);font-size:.93rem}
+th,td{padding:13px;text-align:left;vertical-align:top;border:1px solid var(--line)}
+th{background:var(--panel2);color:var(--accent)}
+.note{border-left:4px solid var(--warn);background:#292516;padding:14px 17px;border-radius:7px;color:#f5dfb4;margin:18px 0}
+.good{border-left:4px solid var(--accent);background:#102a2c;padding:14px 17px;border-radius:7px;color:#c8f3ed;margin:18px 0}
+.small{font-size:.88rem;color:var(--muted)}
+.timeline{border-left:2px solid var(--accent);padding-left:20px;margin:20px 0}
+.timeline div{margin:0 0 18px;position:relative}.timeline div:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);position:absolute;left:-26px;top:8px}
+footer{text-align:center;padding:30px;color:var(--muted)}
+@media(max-width:720px){.nav{align-items:flex-start;flex-direction:column}nav{gap:10px}.hero{padding:65px 0}table{display:block;overflow-x:auto;white-space:normal}}
+@media print{header,.buttons{display:none!important}body{background:white;color:#111;font-size:11pt}.hero{background:white;padding:25px 0}h1,h2,h3{color:#111}.lead,.subtitle,.card p,.card li,.small{color:#333}.card,table{background:white;border-color:#aaa;break-inside:avoid}th{background:#e9eeee;color:#111}td,th{border-color:#aaa}section{padding:25px 0;break-inside:auto}a{color:#075e59;text-decoration:underline}.tag{color:#075e59;border-color:#888}.note,.good{background:#f4f4f4;color:#111}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<div class="brand">NADA<span>.</span>AHMED</div>
+<nav>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#nice">NICE</a><a href="#lab">Forensics Lab</a><a href="#incident">Incident</a><a href="#nist">NIST 800-88</a><a href="#sources">Sources</a>
+</nav></div></header>
+
+<div class="hero"><div class="container">
+<div class="eyebrow">Cybersecurity • Digital Forensics</div>
+<h1>Nada <span>Ahmed</span></h1>
+<p class="lead">Cybersecurity student interested in Digital Forensics, digital evidence analysis, incident investigation, and information security. This portfolio presents my learning, research, and practical work in digital forensics.</p>
+<div class="buttons"><a class="btn" href="#projects">Explore My Work</a><a class="btn secondary" href="#contact">Contact</a><button class="btn secondary" onclick="window.print()">Print / Save as PDF</button></div>
+</div></div>
+
+<main class="container">
+<section id="about"><div class="eyebrow">01 / Profile</div><h2>About Me</h2><p class="subtitle">A short introduction and academic background.</p>
+<div class="grid">
+<div class="card"><h3>Education</h3><p><strong>Egyptian Russian University</strong><br>Cybersecurity<br>Expected Graduation: 2027</p></div>
+<div class="card"><h3>Career Interest</h3><p>Digital Forensics, Cybercrime Investigation, Incident Response, and Digital Evidence Preservation.</p></div>
+<div class="card"><h3>Professional Goal</h3><p>To develop practical skills in investigating digital incidents, handling evidence correctly, and producing clear technical reports.</p></div>
+</div>
+<p class="small">This is a student portfolio. The practical activities below are presented as learning exercises and proposed lab procedures unless an execution result or screenshot is explicitly added.</p>
+</section>
+
+<section id="skills"><div class="eyebrow">02 / Capabilities</div><h2>Skills & Learning</h2><p class="subtitle">Knowledge and training developed through academic study and self-learning.</p>
+<div class="grid">
+<div class="card"><h3>Technical Interests</h3><span class="tag">Digital Forensics</span><span class="tag">Cybersecurity</span><span class="tag">Network Security</span><span class="tag">Evidence Handling</span><span class="tag">Incident Response</span></div>
+<div class="card"><h3>Tools to Practice</h3><span class="tag">Autopsy</span><span class="tag">FTK Imager</span><span class="tag">Volatility</span><span class="tag">Wireshark</span><span class="tag">Windows</span><p class="small">Listed as tools for learning and lab practice; proficiency should be updated after hands-on use.</p></div>
+<div class="card"><h3>Courses & Learning</h3><ul><li>Python Course</li><li>IBM Course</li><li>Network Security learning</li></ul><p class="small">Add certificate names, issuing organizations, dates, and certificate links or images after verifying each credential.</p></div>
+<div class="card"><h3>Languages</h3><ul><li>Arabic — Excellent</li><li>English — Good</li><li>Russian — Good</li></ul></div>
+</div></section>
+
+<section id="projects"><div class="eyebrow">03 / Portfolio Projects</div><h2>Digital Forensics Projects</h2><p class="subtitle">Four assignment areas included in this portfolio.</p>
+<div class="grid">
+<div class="card"><h3>01. NICE Framework</h3><p>Review of three cybersecurity work roles related to digital forensics, including responsibilities and Task, Knowledge, and Skill requirements.</p><a href="#nice">View section →</a></div>
+<div class="card"><h3>02. Forensic Laboratory</h3><p>A proposed disk forensics lab with a controlled scenario, tools, evidence acquisition, hash verification, and examination workflow.</p><a href="#lab">View section →</a></div>
+<div class="card"><h3>03. 6 October / Giza Advertising-Screen Incident</h3><p>Open-source review of the October 29, 2026 advertising-screen incident in Giza, evidence sources, preservation plan, and possible explanations.</p><a href="#incident">View section →</a></div>
+<div class="card"><h3>04. Media Sanitization</h3><p>Comparison of Clear, Purge, and Destroy under NIST SP 800-88 Rev. 2, with proposed choices for HDD, SSD, and USB media.</p><a href="#nist">View section →</a></div>
+</div></section>
+
+<section id="nice"><div class="eyebrow">Project 01</div><h2>NICE Framework Analysis</h2><p class="subtitle">Three work roles connected to digital forensics, based on the NIST NICE Framework.</p>
+<p>The NICE Framework provides a common language for describing cybersecurity work. It uses Task, Knowledge, and Skill (TKS) statements. A work role is a grouping of work for which an individual or team is responsible.</p>
+<div class="good">The role names and descriptions below follow NICE. The TKS examples are concise summaries of relevant framework statements, not a complete reproduction of the official catalog. Use the current NICE Components spreadsheet to confirm the full statement wording and IDs before submitting a detailed report.</div>
+<div class="card"><h3>1. Digital Forensics — PD-WRL-002</h3><p><strong>Work role description:</strong> Analyzes digital evidence from computer security incidents to derive useful information that supports system and network vulnerability mitigation.</p><p><strong>Responsibilities:</strong></p><ul><li>Identify and acquire relevant digital data.</li><li>Examine files, file systems, and other digital artifacts.</li><li>Analyze evidence and document findings.</li><li>Preserve evidence integrity and support incident investigations.</li></ul><p><strong>Relevant KST areas:</strong></p><ul><li><b>Knowledge:</b> forensic tools and techniques, operating systems, file systems, evidence handling, and reporting procedures.</li><li><b>Skills:</b> digital forensic analysis, file-system analysis, evidence collection and preservation, hash verification, and technical reporting.</li><li><b>Tasks:</b> acquire digital media, examine artifacts, analyze data, document findings, and maintain evidence integrity.</li></ul></div>
+<div class="card"><h3>2. Cybercrime Investigation — IN-WRL-001</h3><p><strong>Work role description:</strong> Investigates cyberspace intrusion incidents and crimes, applying investigative methods and tools while balancing prosecution and intelligence needs.</p><p><strong>Responsibilities:</strong></p><ul><li>Investigate cybercrime and intrusion activity.</li><li>Collect and assess information from relevant sources.</li><li>Develop and test investigative leads.</li><li>Document investigative actions and findings.</li></ul><p><strong>Relevant KST areas:</strong></p><ul><li><b>Knowledge:</b> cybercrime methods, investigative procedures, digital environments, evidence requirements, and applicable legal considerations.</li><li><b>Skills:</b> investigative analysis, information evaluation, critical thinking, evidence interpretation, and clear communication.</li><li><b>Tasks:</b> investigate cyber incidents, analyze available information, identify relevant evidence, and prepare findings for appropriate stakeholders.</li></ul></div>
+<div class="card"><h3>3. Digital Evidence Analysis — IN-WRL-002</h3><p><strong>Work role description:</strong> Identifies, collects, examines, and preserves digital evidence using controlled and documented analytical and investigative techniques.</p><p><strong>Responsibilities:</strong></p><ul><li>Identify potential sources of digital evidence.</li><li>Collect and process evidence using documented procedures.</li><li>Examine evidence and correlate relevant artifacts.</li><li>Preserve evidence and communicate analytical results.</li></ul><p><strong>Relevant KST areas:</strong></p><ul><li><b>Knowledge:</b> forensic image processing, reporting procedures, digital evidence principles, and analysis methods.</li><li><b>Skills:</b> packet-level analysis, timeline analysis, collecting and processing digital evidence, preserving integrity, and preparing reports.</li><li><b>Tasks:</b> perform file-signature analysis, timeline analysis, media analysis, evidence collection, and evidence examination.</li></ul></div>
+<h3>Work Role and KST Summary</h3>
+<table><tr><th>Work Role</th><th>Primary focus</th><th>Knowledge (K)</th><th>Skills (S)</th><th>Tasks (T)</th></tr>
+<tr><td>Digital Forensics<br>PD-WRL-002</td><td>Forensic examination supporting security investigations</td><td>Forensic tools, operating systems, file systems</td><td>Forensic analysis, hashing, evidence preservation</td><td>Acquire, examine, analyze, and report digital artifacts</td></tr>
+<tr><td>Cybercrime Investigation<br>IN-WRL-001</td><td>Investigation of cybercrime and intrusions</td><td>Cybercrime methods, investigative processes, legal context</td><td>Investigative reasoning, analysis, communication</td><td>Investigate incidents, assess leads, document findings</td></tr>
+<tr><td>Digital Evidence Analysis<br>IN-WRL-002</td><td>Identification, collection, examination, preservation</td><td>Evidence processing, forensic imaging, reporting</td><td>Evidence collection, timeline and packet analysis</td><td>Collect, process, examine, and preserve evidence</td></tr>
+</table>
+<h3>Beginner Skills, Practical Training & Certifications</h3>
+<div class="grid">
+<div class="card"><h3>Essential beginner skills</h3><ul><li>Basic Windows and Linux knowledge.</li><li>File systems and storage concepts.</li><li>Networking fundamentals.</li><li>Hashing and evidence integrity.</li><li>Accurate note-taking and report writing.</li><li>Ethics, authorization, and chain of custody.</li></ul></div>
+<div class="card"><h3>Skills needing practical training</h3><ul><li>Creating forensic disk images.</li><li>Using Autopsy and FTK Imager.</li><li>Analyzing Windows artifacts and event logs.</li><li>Building timelines and reviewing network captures.</li><li>Documenting evidence acquisition and examination.</li></ul></div>
+<div class="card"><h3>Useful certifications / learning paths</h3><ul><li>CompTIA Security+ — security foundations.</li><li>Autopsy / Sleuth Kit training resources.</li><li>Vendor or recognized digital forensics training.</li><li>GCFE / GCFA — advanced, specialist options.</li></ul><p class="small">These are suggested learning paths, not claims that the student holds these certifications.</p></div>
+</div>
+<p class="small">Official sources: <a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/current-version/change-logs" target="_blank" rel="noopener">NICE current versions and change log</a> · <a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-work-role-videos" target="_blank" rel="noopener">NIST work-role descriptions</a>.</p>
+</section>
+
+<section id="lab"><div class="eyebrow">Project 02</div><h2>Digital Forensics Laboratory Design</h2><p class="subtitle">Disk Forensics — controlled educational scenario.</p>
+<div class="note"><b>Safety and authorization:</b> This is a proposed lab workflow. Perform acquisition only on a test disk or image that you own or have explicit written permission to examine. Do not investigate another person's device or data without authorization.</div>
+<h3>Scenario</h3><p>A small organization reports that a workstation may have been used to store or transfer unauthorized files. The objective is to create a forensic copy of an approved test drive, verify its integrity, examine selected artifacts, and prepare a factual report.</p>
+<h3>Lab equipment and software</h3>
+<table><tr><th>Item</th><th>Purpose</th></tr>
+<tr><td>Forensic workstation / laptop</td><td>Runs the forensic tools and stores case output.</td></tr>
+<tr><td>Approved test HDD or disk image</td><td>Evidence source for the exercise.</td></tr>
+<tr><td>FTK Imager</td><td>Create a forensic image and calculate hashes.</td></tr>
+<tr><td>Autopsy</td><td>Examine file systems, files, metadata, and timelines.</td></tr>
+<tr><td>External evidence drive</td><td>Store the image and case notes securely.</td></tr>
+<tr><td>Write blocker (where applicable)</td><td>Helps prevent changes to the original media during acquisition.</td></tr></table>
+<h3>Step-by-step workflow</h3>
+<ol>
+<li><b>Prepare the case:</b> assign a case number, record authorization, date, examiner, device make/model, serial number, and condition.</li>
+<li><b>Secure the original:</b> photograph the device and connections. Do not browse or modify the original contents.</li>
+<li><b>Connect safely:</b> use a suitable hardware write blocker when acquiring a physical drive, where supported.</li>
+<li><b>Acquire:</b> use FTK Imager to create a forensic image in an appropriate format. Record tool version, settings, start/end times, and any errors.</li>
+<li><b>Hash:</b> calculate and record a cryptographic hash (for example SHA-256) for the source and acquired image where the tool and acquisition method support a valid comparison.</li>
+<li><b>Verify:</b> compare recorded hash values and review acquisition logs. If values differ, stop and investigate; do not claim successful verification.</li>
+<li><b>Examine a copy:</b> open the forensic image in Autopsy, identify file-system details, review relevant artifacts, and record findings.</li>
+<li><b>Report:</b> document methods, tool versions, timestamps, hashes, observations, limitations, and conclusions.</li>
+</ol>
+<h3>Evidence log template</h3>
+<table><tr><th>Field</th><th>Record during your lab</th></tr>
+<tr><td>Case ID</td><td>[Enter case number]</td></tr><tr><td>Evidence ID</td><td>[Enter evidence number]</td></tr><tr><td>Device / serial</td><td>[Enter actual device details]</td></tr><tr><td>Collected by / date</td><td>[Enter examiner and date/time]</td></tr><tr><td>Tool and version</td><td>[Enter actual version]</td></tr><tr><td>SHA-256</td><td>[Paste actual hash value]</td></tr><tr><td>Image location</td><td>[Enter secure storage location]</td></tr><tr><td>Verification result</td><td>[Pass / Fail / Not completed]</td></tr></table>
+<div class="note"><b>Important:</b> The following visual is a simulated training mockup, not a screenshot from a real Autopsy session. Replace it with your own practical screenshot if required.</div><div class="card"><h3>Autopsy interface — illustrative mockup</h3><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDExMDAgNjIwIj48cmVjdCB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI2MjAiIGZpbGw9IiNlZWYyZjciLz48cmVjdCB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI1MiIgZmlsbD0iIzI2Mzg0ZCIvPjx0ZXh0IHg9IjI1IiB5PSIzNCIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMiI+QXV0b3BzeSDigJQgRGlnaXRhbCBGb3JlbnNpY3MgVHJhaW5pbmcgQ2FzZTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iNzIiIHdpZHRoPSIyNTAiIGhlaWdodD0iNDcwIiByeD0iOCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iI2I4YzVkMyIvPjx0ZXh0IHg9IjQwIiB5PSIxMTAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxOSIgZmlsbD0iIzI2Mzg0ZCI+RGF0YSBTb3VyY2VzPC90ZXh0PjxnIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzM1NDg1ZCI+PHRleHQgeD0iNDAiIHk9IjE1NSI+4pa4IHNhbXBsZV9pbWFnZS5FMDE8L3RleHQ+PHRleHQgeD0iNTgiIHk9IjE5NSI+4pa4IEZpbGUgVmlld3M8L3RleHQ+PHRleHQgeD0iNzUiIHk9IjIzNSI+4pa4IEZpbGUgVHlwZXM8L3RleHQ+PHRleHQgeD0iNzUiIHk9IjI3NSI+4pa4IFJlY2VudCBEb2N1bWVudHM8L3RleHQ+PHRleHQgeD0iNTgiIHk9IjMxNSI+4pa4IFJlc3VsdHM8L3RleHQ+PHRleHQgeD0iNzUiIHk9IjM1NSI+4pa4IEtleXdvcmQgU2VhcmNoPC90ZXh0Pjx0ZXh0IHg9Ijc1IiB5PSIzOTUiPuKWuCBIYXNoIExvb2t1cDwvdGV4dD48L2c+PHJlY3QgeD0iMjkwIiB5PSI3MiIgd2lkdGg9Ijc5MCIgaGVpZ2h0PSI0NzAiIHJ4PSI4IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjYjhjNWQzIi8+PHRleHQgeD0iMzE1IiB5PSIxMTAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzI2Mzg0ZCI+RmlsZSBMaXN0aW5nIOKAlCBpbGx1c3RyYXRpdmUgZXhhbXBsZTwvdGV4dD48cmVjdCB4PSIzMTAiIHk9IjEzMCIgd2lkdGg9Ijc1MCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2U2ZWRmNCIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzI2Mzg0ZCI+PHRleHQgeD0iMzI1IiB5PSIxNTUiPk5hbWU8L3RleHQ+PHRleHQgeD0iNjEwIiB5PSIxNTUiPlR5cGU8L3RleHQ+PHRleHQgeD0iNzUwIiB5PSIxNTUiPlNpemU8L3RleHQ+PHRleHQgeD0iODc1IiB5PSIxNTUiPk1vZGlmaWVkPC90ZXh0PjwvZz48ZyBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiMzNTQ4NWQiPjx0ZXh0IHg9IjMyNSIgeT0iMjA1Ij5Eb2N1bWVudHM8L3RleHQ+PHRleHQgeD0iNjEwIiB5PSIyMDUiPkZvbGRlcjwvdGV4dD48dGV4dCB4PSI3NTAiIHk9IjIwNSI+4oCUPC90ZXh0Pjx0ZXh0IHg9Ijg3NSIgeT0iMjA1Ij5TYW1wbGU8L3RleHQ+PHRleHQgeD0iMzI1IiB5PSIyNDUiPm5vdGVzLnR4dDwvdGV4dD48dGV4dCB4PSI2MTAiIHk9IjI0NSI+VGV4dDwvdGV4dD48dGV4dCB4PSI3NTAiIHk9IjI0NSI+MS4yIEtCPC90ZXh0Pjx0ZXh0IHg9Ijg3NSIgeT0iMjQ1Ij5TYW1wbGU8L3RleHQ+PHRleHQgeD0iMzI1IiB5PSIyODUiPmltYWdlXzAxLmpwZzwvdGV4dD48dGV4dCB4PSI2MTAiIHk9IjI4NSI+SlBFRzwvdGV4dD48dGV4dCB4PSI3NTAiIHk9IjI4NSI+MjQ1IEtCPC90ZXh0Pjx0ZXh0IHg9Ijg3NSIgeT0iMjg1Ij5TYW1wbGU8L3RleHQ+PC9nPjxyZWN0IHg9IjMxMCIgeT0iMzMwIiB3aWR0aD0iNzUwIiBoZWlnaHQ9IjE4NSIgcng9IjUiIGZpbGw9IiNmN2Y5ZmIiIHN0cm9rZT0iI2Q1ZGVlOCIvPjx0ZXh0IHg9IjMzMCIgeT0iMzY1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNjM4NGQiPkV4YW1pbmF0aW9uIG5vdGVzPC90ZXh0PjxnIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzM1NDg1ZCI+PHRleHQgeD0iMzMwIiB5PSI0MDUiPuKAoiBSZXZpZXcgZmlsZSBtZXRhZGF0YSBhbmQgdGltZXN0YW1wcy48L3RleHQ+PHRleHQgeD0iMzMwIiB5PSI0NDAiPuKAoiBSZWNvcmQgcmVsZXZhbnQgYXJ0aWZhY3RzIGFuZCBmaWxlIHBhdGhzLjwvdGV4dD48dGV4dCB4PSIzMzAiIHk9IjQ3NSI+4oCiIENvcnJlbGF0ZSBmaW5kaW5ncyB3aXRoIHRoZSBjYXNlIHF1ZXN0aW9uLjwvdGV4dD48L2c+PHJlY3QgeT0iNTYwIiB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI2MCIgZmlsbD0iIzlkMmYyZiIvPjx0ZXh0IHg9IjU1MCIgeT0iNTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSI+U0lNVUxBVEVEIE1PQ0tVUCDigJQgTk9UIEEgUkVBTCBTQ1JFRU5TSE9UPC90ZXh0Pjwvc3ZnPg==" alt="Simulated Autopsy training interface" style="width:100%;border-radius:10px;border:1px solid #ccd5df"></div><h3>Results and screenshots</h3><p>Add your own screenshots here after completing the lab: (1) FTK Imager source selection, (2) acquisition progress and completion, (3) hash results, (4) Autopsy case and data source, (5) one examined artifact, and (6) final report summary.</p>
+<div class="good">Do not insert invented screenshots, hash values, recovered files, or findings. If the lab has not yet been performed, label this section “Planned Procedure — Not Yet Executed.”</div>
+<h3>Peer testing and improvement</h3><p>Ask another student to follow the guide using a separate approved test image. Record any unclear step, missing prerequisite, or difference in results. Update the guide and include a short revision log.</p>
+</section>
+
+<section id="incident"><div class="eyebrow">Project 03 • Case Study</div><h2>6 October / Giza Advertising-Screen Incident</h2><p class="subtitle">Open-source analysis of the advertising-screen incident reported in Giza, Egypt.</p>
+<div class="note"><b>Date clarification:</b> The official Ministry of Interior statement and multiple news reports identify the incident date as 29 October 2026. “October 6th” appears to be the assignment's title/reference, not the confirmed incident date. The assignment wording “6 October” may refer to the 6th of October area/city. The official statement itself says “one of the roads in Giza”; press coverage identifies the screen as being on the 26 July Corridor, toward Sheikh Zayed. The publicly reported incident date is 29 October 2026.</div>
+<h3>Incident overview — confirmed public information</h3><ul>
+<li>On 29 October 2026, authorities reported that unauthorized material appeared on an electronic advertising screen on a road in Giza.</li>
+<li>The Ministry of Interior stated that the advertising company had a contract with an international company that distributes advertisements electronically.</li>
+<li>The Ministry's statement said the international company's website had been subjected to an electronic intrusion and that the content appeared on the referenced screen and similar screens in several countries at the same time.</li>
+<li>The company reportedly stopped broadcasts on its screens while technical measures were taken to address the incident and restore normal broadcasting.</li>
+<li>The public statement does not provide the technical attack vector, attacker identity, exploited vulnerability, or forensic logs.</li>
+</ul>
+<h3>Source register and credibility assessment</h3>
+<table><tr><th>Source</th><th>Information used</th><th>Credibility / limitation</th></tr>
+<tr><td><a href="https://www.moi.gov.eg/news/getdetails?newsId=bbfb00a8-b8e2-4c10-81bd-161ba437d035" target="_blank" rel="noopener">Egyptian Ministry of Interior</a></td><td>Official statement: incident detected on 29 October, Giza road, international platform intrusion claim, broadcast stopped, legal action.</td><td><b>High for the content of the official statement.</b> It is not a public forensic report and does not disclose technical evidence.</td></tr>
+<tr><td><a href="https://www.masrawy.com/news/news_cases/details/2026/10/29/3070716" target="_blank" rel="noopener">Masrawy</a></td><td>Reports the Ministry's statement and summarizes the response.</td><td><b>Medium-high for reporting the official statement.</b> Much of the technical account is attributed to the Ministry.</td></tr>
+
+<tr><td><a href="https://www.youtube.com/watch?v=uPpDFk_oCSY" target="_blank" rel="noopener">BBC News Arabic video report</a></td><td>Video/news coverage; reports the company's statement and the Ministry's explanation.</td><td><b>Established international news organization.</b> Secondary source; distinguish company and official claims from independently verified facts.</td></tr>
+</table>
+<h3>Digital evidence that investigators could request</h3>
+<ul><li><b>Advertising platform:</b> administrator login history, content upload history, API activity, account changes, access tokens, and audit logs.</li>
+<li><b>Web infrastructure:</b> web server, application, database, DNS, CDN, WAF, and hosting-provider logs.</li>
+<li><b>Network:</b> firewall, VPN, proxy, router, and network flow records, including relevant timestamps and source/destination metadata.</li>
+<li><b>Screen controller:</b> controller logs, playlist/cache, device configuration, firmware version, remote-management history, and local timestamps.</li>
+<li><b>CCTV and physical access:</b> footage of the screen cabinet, control room, maintenance visits, and access records.</li>
+<li><b>Social media and public reporting:</b> original videos, post URLs, upload times, platform identifiers, and preserved copies with context.</li>
+<li><b>Company records:</b> incident response notes, staff interviews, vendor communications, and change/maintenance tickets.</li></ul>
+<h3>Evidence collection and preservation plan</h3>
+<ol>
+<li>Obtain written legal authority and define scope, systems, accounts, and time range.</li>
+<li>Identify evidence owners and preserve relevant logs immediately; request retention from providers before routine deletion.</li>
+<li>Record each evidence item with a unique ID, source, custodian, collector, date/time with time zone, collection method, and condition.</li>
+<li>Acquire forensic copies or exports using approved methods that minimize changes to original evidence.</li>
+<li>Calculate SHA-256 hashes for collected files or images where applicable. Record the hash, tool, version, and time; re-check after transfer.</li>
+<li>Store originals and working copies separately with access controls and an audit trail.</li>
+<li>Maintain a Chain of Custody form for every transfer, access, examination, and storage change.</li>
+<li>Normalize timestamps to a documented reference time (for example UTC), while preserving original timestamps and time-zone information.</li>
+</ol>
+<h3>Chain of Custody — required fields</h3>
+<table><tr><th>Field</th><th>What to document</th></tr><tr><td>Evidence ID / description</td><td>Unique identifier and clear description</td></tr><tr><td>Source / location</td><td>System, device, account, or physical location</td></tr><tr><td>Collected by</td><td>Name and role of authorized collector</td></tr><tr><td>Date and time</td><td>Timestamp and time zone</td></tr><tr><td>Method / tool</td><td>Collection procedure and tool/version</td></tr><tr><td>Hash</td><td>SHA-256 value, if applicable</td></tr><tr><td>Transfer history</td><td>From, to, date/time, purpose, signatures</td></tr><tr><td>Storage</td><td>Secure location and access restrictions</td></tr></table>
+<h3>Public timeline</h3><div class="timeline">
+<div><b>29 October 2026 — Incident reported</b><br><span class="small">The Ministry of Interior said monitoring identified unauthorized content on an advertising screen in Giza.</span></div>
+<div><b>29 October 2026 — Initial official explanation</b><br><span class="small">The Ministry stated that the international advertising company's website had been compromised and similar screens in several countries showed the content at the same time.</span></div>
+<div><b>29 October 2026 — Containment reported</b><br><span class="small">The company stopped broadcasts on its screens while technical measures were taken.</span></div>
+<div><b>After the public statement</b><br><span class="small">The Ministry said legal action had been taken. A detailed public forensic timeline is not available in the cited statement.</span></div>
+</div>
+<h3>Three possible explanations to investigate — not confirmed findings</h3>
+<div class="grid">
+<div class="card"><h3>Hypothesis 1: Compromised central platform</h3><p>An attacker may have gained access to the international content-management platform or its administrator account and distributed unauthorized media to connected screens. Check authentication logs, upload records, account changes, and API events.</p></div>
+<div class="card"><h3>Hypothesis 2: Compromised vendor credentials or integration</h3><p>Credentials, an API key, or a third-party integration may have been misused. Check token issuance, privileged access, vendor access logs, and unusual API requests.</p></div>
+<div class="card"><h3>Hypothesis 3: Local controller or operational error</h3><p>A local device compromise, unauthorized maintenance action, or incorrect playlist/configuration could have affected a screen. Check controller logs, physical access, maintenance records, and whether other screens received the same content from the central service.</p></div>
+</div>
+<p class="small">These are investigation hypotheses only. Public information does not establish which technical mechanism occurred. No attempt was made to access or test any real system.</p>
+<h3>Preliminary conclusion</h3><p>Available public reporting supports that unauthorized content appeared on an advertising screen in Giza on 29 October 2026 and that the Ministry attributed the incident to an intrusion affecting an international advertising company's website, with similar screens affected in other countries. Determining the actual entry point, affected accounts, attacker, and exact sequence requires original logs, device images, provider records, and a documented forensic examination.</p>
+</section>
+
+<section id="nist"><div class="eyebrow">Project 04</div><h2>Media Sanitization — NIST SP 800-88</h2><p class="subtitle">Understanding Clear, Purge, and Destroy for HDD, SSD, and USB media.</p>
+<div class="good">Reference used: NIST SP 800-88 Rev. 2, published September 2025. This revision supersedes Rev. 1 (2014). Always follow the current standard, device manufacturer guidance, and your organization's approved sanitization policy.</div>
+<table><tr><th>Method</th><th>Meaning</th><th>Typical approach</th><th>Important note</th></tr>
+<tr><td><b>Clear</b></td><td>Applies logical techniques to sanitize user-addressable storage areas against ordinary recovery methods.</td><td>Appropriate overwrite or supported reset procedure.</td><td>May not address inaccessible or remapped areas on some media.</td></tr>
+<tr><td><b>Purge</b></td><td>Uses stronger techniques to make target data recovery infeasible using state-of-the-art laboratory techniques while preserving the device for possible reuse.</td><td>Supported sanitize/secure-erase command or qualified cryptographic erase, where requirements are met.</td><td>Must be supported by the exact media and validated; do not assume every “secure erase” option is equivalent.</td></tr>
+<tr><td><b>Destroy</b></td><td>Physically destroys the media so target data cannot be recovered using state-of-the-art laboratory techniques.</td><td>Approved physical destruction process by a qualified provider.</td><td>Device is no longer usable. Follow safety and environmental rules.</td></tr>
+</table>
+<h3>Recommended method by media type</h3>
+<table><tr><th>Media</th><th>Suggested method</th><th>Reason and conditions</th></tr>
+<tr><td>Magnetic HDD</td><td><b>Purge</b> when a supported, validated technique is available; otherwise Destroy for high-sensitivity data.</td><td>HDDs are magnetic media. Select a technique approved for the exact drive and policy. A simple file deletion or quick format is not sufficient sanitization.</td></tr>
+<tr><td>SSD</td><td><b>Purge</b> using a manufacturer-supported sanitize or qualified cryptographic erase procedure; Destroy if it cannot be reliably sanitized.</td><td>Wear-leveling and over-provisioned areas mean ordinary overwriting may not reach every physical cell. Verify device support and procedure.</td></tr>
+<tr><td>USB flash drive</td><td><b>Destroy</b> for highly sensitive data when a reliable purge method cannot be established; otherwise use a validated device-supported purge.</td><td>USB flash devices vary widely in controller behavior and sanitize support. Do not assume a normal format securely erases all flash cells.</td></tr>
+</table>
+<p class="small">The final selection must be based on media type, sensitivity, device capability, manufacturer instructions, and the organization's risk decision. These are proposed choices for the assignment, not a record of a completed wipe.</p>
+<h3>Safe verification workflow for an approved test device</h3>
+<ol>
+<li>Obtain the instructor's explicit approval and use a disposable test device containing no personal or important data.</li>
+<li>Record make, model, serial number, capacity, media type, firmware, and condition.</li>
+<li>Choose a sanitization technique supported by the manufacturer and approved by the applicable policy.</li>
+<li>Record the tool, version, settings, operator, date/time, and any warnings or errors before starting.</li>
+<li>Execute the approved sanitization procedure. Do not experiment on a production or personal drive.</li>
+<li>Verify completion using the tool's result, device status, and the verification procedure appropriate to the chosen technique.</li>
+<li>Have the responsible authority validate whether the result meets the required level of assurance.</li>
+<li>Complete and sign the Sanitization Certificate; retain the logs and supporting records.</li>
+</ol>
+<div class="note"><b>Important:</b> This is a simulated checklist, not proof that a device was erased. Do not run sanitization on a personal or production drive.</div><div class="card"><h3>Sanitization workflow — illustrative mockup</h3><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDExMDAgNjIwIj48cmVjdCB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI2MjAiIGZpbGw9IiNmMWY0ZjgiLz48cmVjdCB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI1NSIgZmlsbD0iIzI2Mzg0ZCIvPjx0ZXh0IHg9IjI1IiB5PSIzNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPk1lZGlhIFNhbml0aXphdGlvbiDigJQgVHJhaW5pbmcgUmVjb3JkPC90ZXh0PjxyZWN0IHg9IjM1IiB5PSI4MCIgd2lkdGg9IjEwMzAiIGhlaWdodD0iNDUwIiByeD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiNjNWQwZGMiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjcwIiB5PSIxMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMyNjM4NGQiPk5JU1QgU1AgODAwLTg4IFJldi4gMiDigJQgRGVtb25zdHJhdGlvbiBDaGVja2xpc3Q8L3RleHQ+PHRleHQgeD0iNzAiIHk9IjE3NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMzU0ODVkIj5UcmFpbmluZyBtZWRpYTogVVNCIChleGFtcGxlIG9ubHkpICAgQXNzZXQgSUQ6IFtub3QgYXNzaWduZWRdPC90ZXh0PjxnIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxOSIgZmlsbD0iIzM1NDg1ZCI+PHRleHQgeD0iODUiIHk9IjIzMCI+4pahIENvbmZpcm0gZGV2aWNlIGlkZW50aXR5IGFuZCBvd25lciBhdXRob3JpemF0aW9uPC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSIyODAiPuKWoSBTZWxlY3QgQ2xlYXIgLyBQdXJnZSAvIERlc3Ryb3kgYmFzZWQgb24gbWVkaWEgYW5kIHJpc2s8L3RleHQ+PHRleHQgeD0iODUiIHk9IjMzMCI+4pahIFVzZSBhbiBhcHByb3ZlZCBtZXRob2QgZm9yIHRoZSBleGFjdCBkZXZpY2U8L3RleHQ+PHRleHQgeD0iODUiIHk9IjM4MCI+4pahIFJlY29yZCB0b29sLCB2ZXJzaW9uLCBkYXRlLCBvcGVyYXRvciwgYW5kIG91dGNvbWU8L3RleHQ+PHRleHQgeD0iODUiIHk9IjQzMCI+4pahIFZlcmlmeSB0aGUgcmVzdWx0IGFuZCBjb21wbGV0ZSB0aGUgY2VydGlmaWNhdGU8L3RleHQ+PC9nPjx0ZXh0IHg9IjcwIiB5PSI0OTUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzhhM2IyZiI+Tm8gc3RvcmFnZSBkZXZpY2Ugd2FzIGVyYXNlZCBpbiBjcmVhdGluZyB0aGlzIG1vY2t1cC4gUmVhbCBsYWIgZGF0YSBpcyByZXF1aXJlZC48L3RleHQ+PHJlY3QgeT0iNTYwIiB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI2MCIgZmlsbD0iIzlkMmYyZiIvPjx0ZXh0IHg9IjU1MCIgeT0iNTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSI+U0lNVUxBVEVEIE1PQ0tVUCDigJQgTk9UIFBST09GIE9GIFNBTklUSVpBVElPTjwvdGV4dD48L3N2Zz4=" alt="Simulated media sanitization checklist" style="width:100%;border-radius:10px;border:1px solid #ccd5df"></div><h3>Sanitization Certificate — template</h3>
+<table><tr><th>Certificate field</th><th>Value to complete from the actual test</th></tr>
+<tr><td>Organization / lab</td><td>[Enter lab or organization]</td></tr><tr><td>Device type</td><td>[HDD / SSD / USB]</td></tr><tr><td>Manufacturer / model</td><td>[Enter actual details]</td></tr><tr><td>Serial number / asset ID</td><td>[Enter actual identifier]</td></tr><tr><td>Capacity</td><td>[Enter capacity]</td></tr><tr><td>Sanitization method</td><td>[Clear / Purge / Destroy]</td></tr><tr><td>Technique / tool</td><td>[Enter exact technique and version]</td></tr><tr><td>Start / completion time</td><td>[Enter date, time, and time zone]</td></tr><tr><td>Verification evidence</td><td>[Attach actual logs or result]</td></tr><tr><td>Validation decision</td><td>[Approved / Rejected / Pending]</td></tr><tr><td>Operator / approver</td><td>[Names, roles, signatures]</td></tr><tr><td>Exceptions / notes</td><td>[Record errors, limitations, or exceptions]</td></tr></table>
+<div class="note"><b>Do not claim successful sanitization until the approved test has actually been performed and the result has been verified and validated.</b></div>
+</section>
+
+<section id="contact"><div class="eyebrow">04 / Get in touch</div><h2>Contact</h2><p class="subtitle">Connect for learning, collaboration, and cybersecurity opportunities.</p>
+<div class="card"><p><b>Name:</b> Nada Ahmed</p><p><b>University:</b> Egyptian Russian University</p><p><b>Field:</b> Cybersecurity</p><p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/nada-ahmed-952322314/" target="_blank" rel="noopener">linkedin.com/in/nada-ahmed-952322314</a></p><p class="small">Add a professional email address if you want it displayed publicly.</p></div>
+</section>
+
+<section id="sources"><div class="eyebrow">References</div><h2>Sources & Further Reading</h2><ul>
+<li><a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/current-version/change-logs" target="_blank" rel="noopener">NIST NICE Framework — Current Versions and Change Logs</a></li>
+<li><a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-work-role-videos" target="_blank" rel="noopener">NIST NICE Framework — Work Role Descriptions</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/88/r2/final" target="_blank" rel="noopener">NIST SP 800-88 Rev. 2 — Guidelines for Media Sanitization</a></li>
+<li><a href="https://www.moi.gov.eg/news/getdetails?newsId=bbfb00a8-b8e2-4c10-81bd-161ba437d035" target="_blank" rel="noopener">Egyptian Ministry of Interior — Official statement, 29 October 2026</a></li>
+<li><a href="https://www.masrawy.com/news/news_cases/details/2026/10/29/3070716" target="_blank" rel="noopener">Masrawy — Reporting on the Giza advertising-screen incident</a></li>
+<li><a href="https://www.youtube.com/watch?v=uPpDFk_oCSY" target="_blank" rel="noopener">BBC News Arabic — Video report on the incident</a></li>
+<li><a href="https://www.autopsy.com/" target="_blank" rel="noopener">Autopsy Digital Forensics Platform</a> · <a href="https://www.exterro.com/ftk-imager" target="_blank" rel="noopener">FTK Imager</a></li>
+</ul>
+<p class="small">Research note: Public sources describe only the information available at publication time. Technical conclusions require access to original evidence and cannot be established from social-media posts alone.</p>
+</section>
+</main>
+<footer>© 2026 Nada Ahmed • Digital Forensics Portfolio • Built with HTML & CSS</footer>
+</body></html>
